@@ -52,6 +52,9 @@ func main() {
 	age6 := 40
 	fmt.Println(name6, age6)
 	fmt.Println(name7, age7)
+
+	// 同包里的函数可以直接调用。dataTypeChange 定义在 dataTypeChange.go
+	dataTypeChange()
 }
 
 // go run index.go 运行文件
